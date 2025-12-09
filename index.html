@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clément Leroy-Bache - Portfolio BTS SIO SISR</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <canvas id="matrix-bg"></canvas>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">Clément Leroy-Bache Portfolio</div>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#veille">Veille Technologique</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <div class="profile-placeholder">👨‍💻</div>
+                </div>
+                <h1>Clément Leroy-Bache</h1>
+                <p class="subtitle">Étudiant BTS SIO option SISR</p>
+                <p class="hero-description">
+                    Passionné par les infrastructures réseau et la cybersécurité, 
+                    je développe mes compétences en administration systèmes et réseaux 
+                    pour devenir un professionnel de l'IT.
+                </p>
+                <div class="cta-buttons">
+                    <a href="https://www.linkedin.com/in/cl%C3%A9ment-leroy-bache-3a9404377/" class="btn btn-primary" target="_blank">
+                        🔗 LinkedIn
+                    </a>
+                    <a href="cv_clement_leroy_bache.pdf" class="btn btn-secondary" target="_blank">
+                        📄 Télécharger mon CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="card">
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                    Actuellement en BTS SIO option SISR, je me spécialise dans l'administration 
+                    des systèmes et des réseaux. Mon objectif est de maîtriser les technologies 
+                    essentielles à la gestion d'infrastructures IT sécurisées et performantes.
+                </p>
+                
+                <h3 style="color: var(--accent-cyan); margin: 2rem 0 1rem;">📚 Formation</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2025 - 2026</div>
+                        <h4>BTS SIO option SISR</h4>
+                        <p style="color: var(--text-secondary);">
+                            Solutions d'Infrastructure, Systèmes et Réseaux<br>
+                            <em>lycée dampierre</em>
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022 - 2025</div>
+                        <h4>Baccalauréat</h4>
+                        <p style="color: var(--text-secondary);">
+                            <br>BAC Général </br>
+                            <br>Spécialité Numérique et Sciences Informatiques (NSI)
+                            <br>Spécialité mathématiques
+                        </p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--accent-cyan); margin: 2rem 0 1rem;">🏆 Certifications</h3>
+                <div style="text-align: center;">
+                    <a href="cert_anssi.pdf" target="_blank" class="cert-badge">
+                        🛡️ Certification ANSSI
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                
+                <div class="card project-card">
+                    <h3 style="color: var(--accent-blue); margin-bottom: 0.5rem;">
+                        🌐 projet personnel
+                    </h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                        conception d'une infrastructure de machines virtuelles hébergeant
+                        des comptes sur des jeux vidéos , automatisé via des scripts Python
+                        grace a une IA détection d'image automatisant toutes taches répétitives.
+                        chaque compte était paramétré de sorte à être connecté via une IP différente en passant par l'intermédiaire de proxy
+                    </p>
+                    <div>
+                        <span class="project-tag tag-dev">Développement</span>
+                        <span class="project-tag tag-reseau">Réseau</span>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 1rem;">
+                        <strong>Technologies :</strong> python , VMware , proxifier , LUA , pyautogui
+                    </p>
+                </div>
+
+                <div class="card project-card">
+                    <h3 style="color: var(--accent-purple); margin-bottom: 0.5rem;">
+                        🖥️ Serveur Windows avec Active Directory
+                    </h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                        Installation et configuration d'un serveur Windows avec AD DS, 
+                        gestion des utilisateurs, GPO et DNS.
+                    </p>
+                    <div>
+                        <span class="project-tag tag-systeme">Système</span>
+                        <span class="project-tag tag-securite">Sécurité</span>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 1rem;">
+                        <strong>Technologies :</strong> Windows Server, Active Directory, PowerShell
+                    </p>
+                </div>
+
+                <div class="card project-card">
+                    <h3 style="color: var(--accent-green); margin-bottom: 0.5rem;">
+                        🐍 Script d'automatisation réseau
+                    </h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                        Développement d'un script Python pour automatiser la surveillance 
+                        et la configuration de périphériques réseau.
+                    </p>
+                    <div>
+                        <span class="project-tag tag-dev">Développement</span>
+                        <span class="project-tag tag-reseau">Réseau</span>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 1rem;">
+                        <strong>Technologies :</strong> Python, Netmiko, SSH
+                    </p>
+                </div>
+            </div>
+            
+        </section>
+
+        <section id="competences">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="card">
+                <div class="skills-container">
+                    
+                    <div class="skill-category">
+                        <h3>🌐 Réseaux</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">VLANs et routage inter-VLAN</li>
+                            <li class="skill-item">Protocoles TCP/IP, DNS, DHCP</li>
+                            <li class="skill-item">Câblage réseau</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>🖥️ Systèmes</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Windows Server (AD, DNS, DHCP)</li>
+                            <li class="skill-item">Linux (Debian, Ubuntu)</li>
+                            <li class="skill-item">Virtualisation (VirtualBox, VMware)</li>
+                            <li class="skill-item">PowerShell / Bash</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>🔒 Sécurité</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">VPN et chiffrement</li>
+                            <li class="skill-item">Analyse de vulnérabilités</li>
+                            <li class="skill-item">Certification ANSSI</li>
+                            <li class="skill-item">Bonnes pratiques RGPD</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>💻 Développement</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Python</li>
+                            <li class="skill-item">HTML / CSS / JavaScript</li>
+                            <li class="skill-item">SQL</li>
+                            <li class="skill-item">Git / GitHub</li>
+                            <li class="skill-item">Scripts d'automatisation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION VEILLE TECHNOLOGIQUE -->
+        <section id="veille">
+            <h2 class="section-title">Veille Technologique</h2>
+            <div class="card">
+                <p style="color: var(--text-secondary); margin-bottom: 2rem; text-align: center;">
+                    Je me tiens constamment informé des évolutions technologiques et des nouvelles tendances 
+                    dans le domaine des infrastructures IT et de la cybersécurité.
+                </p>
+
+                <div class="veille-container">
+                    <!-- Sources d'information -->
+                    <div class="veille-category">
+                        <h3>📰 Sources d'information</h3>
+                        <div class="veille-grid">
+                            <a href="https://www.lemondeinformatique.fr/" target="_blank" class="veille-item">
+                                <div class="veille-icon">🌐</div>
+                                <h4>Le Monde Informatique</h4>
+                                <p>Actualités IT et entreprise</p>
+                            </a>
+                            <a href="https://www.it-connect.fr/" target="_blank" class="veille-item">
+                                <div class="veille-icon">💻</div>
+                                <h4>IT-Connect</h4>
+                                <p>Tutoriels systèmes & réseaux</p>
+                            </a>
+                            <a href="https://korben.info/" target="_blank" class="veille-item">
+                                <div class="veille-icon">🔧</div>
+                                <h4>Korben</h4>
+                                <p>Tech, sécurité & outils</p>
+                            </a>
+                            <a href="https://www.cert.ssi.gouv.fr/" target="_blank" class="veille-item">
+                                <div class="veille-icon">🛡️</div>
+                                <h4>CERT-FR (ANSSI)</h4>
+                                <p>Alertes de sécurité</p>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Chaînes YouTube -->
+                    <div class="veille-category">
+                        <h3>🎥 Chaînes YouTube</h3>
+                        <div class="veille-grid">
+                            <a href="https://www.youtube.com/@NetworkChuck" target="_blank" class="veille-item">
+                                <div class="veille-icon">📡</div>
+                                <h4>NetworkChuck</h4>
+                                <p>Réseaux & cybersécurité</p>
+                            </a>
+                            <a href="https://www.youtube.com/@cocadmin" target="_blank" class="veille-item">
+                                <div class="veille-icon">🐧</div>
+                                <h4>Cocadmin</h4>
+                                <p>Administration système</p>
+                            </a>
+                            <a href="https://www.youtube.com/@DavidBombal" target="_blank" class="veille-item">
+                                <div class="veille-icon">🔐</div>
+                                <h4>David Bombal</h4>
+                                <p>CCNA & Ethical Hacking</p>
+                            </a>
+                            <a href="https://www.youtube.com/@xavki-linux" target="_blank" class="veille-item">
+                                <div class="veille-icon">⚙️</div>
+                                <h4>Xavki</h4>
+                                <p>DevOps & Linux</p>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Thématiques suivies -->
+                    <div class="veille-category">
+                        <h3>🎯 Thématiques suivies</h3>
+                        <div class="veille-tags">
+                            <span class="veille-tag tag-reseau">Cloud Computing</span>
+                            <span class="veille-tag tag-securite">Cybersécurité</span>
+                            <span class="veille-tag tag-systeme">Virtualisation</span>
+                            <span class="veille-tag tag-dev">DevOps</span>
+                            <span class="veille-tag tag-reseau">SDN (Software Defined Network)</span>
+                            <span class="veille-tag tag-securite">Zero Trust</span>
+                            <span class="veille-tag tag-systeme">Conteneurisation</span>
+                            <span class="veille-tag tag-dev">Infrastructure as Code</span>
+                        </div>
+                    </div>
+
+                    <!-- Outils de veille -->
+                    <div class="veille-category">
+                        <h3>🔔 Outils de veille</h3>
+                        <ul class="skill-list" style="columns: 2; column-gap: 2rem;">
+                            <li class="skill-item">Google Alerts (mots-clés tech)</li>
+                            <li class="skill-item">Feedly (agrégateur RSS)</li>
+                            <li class="skill-item">Reddit (r/sysadmin, r/networking)</li>
+                            <li class="skill-item">LinkedIn (groupes IT)</li>
+                            <li class="skill-item">Twitter/X (comptes tech)</li>
+                            <li class="skill-item">Podcasts (NoLimitSecu, Underscore_)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Me contacter</h2>
+            <div class="card">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        📧 Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Clément Leroy-Bache - Portfolio BTS SIO SISR</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
